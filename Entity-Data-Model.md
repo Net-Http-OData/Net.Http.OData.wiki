@@ -1,8 +1,6 @@
-# Entity Data Model
-
 The Entity Data Model describes the entitites in the OData service, the following classes and their public members are contained within the namespace `Net.Http.OData.Model`.
 
-### EdmCollectionType
+## EdmCollectionType
 
 Represents a collection type in the Entity Data Model.
 
@@ -10,7 +8,7 @@ Represents a collection type in the Entity Data Model.
 |--------|-----------|
 |EdmType ContainedType { get; }|Gets the EdmType contained in the collection.|
 
-### EdmComplexType
+## EdmComplexType
 
 Represents a complex type in the Entity Data Model.
 
@@ -23,7 +21,7 @@ Represents a complex type in the Entity Data Model.
 |------|-----------|
 |EdmProperty GetProperty(string name)|Gets the property with the specified name.|
 
-### EdmEnumMember
+## EdmEnumMember
 
 Represents an enum member in the Entity Data Model.
 
@@ -32,7 +30,7 @@ Represents an enum member in the Entity Data Model.
 |string Name { get; }|Gets the name of the enum member.|
 |int Value { get; }|Gets the integer value of the enum member.|
 
-### EdmEnumType
+## EdmEnumType
 
 Represents an Enum type in the Entity Data Model.
 
@@ -44,7 +42,7 @@ Represents an Enum type in the Entity Data Model.
 |------|-----------|
 |object GetClrValue(string value)|Gets the CLR Enum value for the specified Enum member in the Entity Data Model.|
 
-### EdmPrimitiveType
+## EdmPrimitiveType
 
 Represents a primitive type in the Entity Data Model.
 
@@ -82,7 +80,7 @@ Represents a primitive type in the Entity Data Model.
 |static EdmType String { get; }||
 |static EdmType TimeOfDay { get; }||
 
-### EdmProperty
+## EdmProperty
 
 Represents an entity property in the Entity Data Model.
 
@@ -95,7 +93,7 @@ Represents an entity property in the Entity Data Model.
 |string Name { get; }|Gets the name of the property.|
 |EdmType PropertyType { get; }|Gets the type of the property in the Entity Data Model.|
 
-### EdmType
+## EdmType
 
 Represents a type in the Entity Data Model.
 
@@ -109,7 +107,7 @@ Represents a type in the Entity Data Model.
 |------|-----------|
 |static EdmType GetEdmType(Type clrType)|Gets the EdmType for the specified CLR type in the Entity Data Model.|
 
-### EntityDataModel
+## EntityDataModel
 
 Represents the Entity Data Model.
 
@@ -124,7 +122,7 @@ Represents the Entity Data Model.
 |------|-----------|
 |EntitySet EntitySetForPath(string path)|Gets the EntitySet for the path segment of a URI.|
 
-### EntityDataModelBuilder
+## EntityDataModelBuilder
 
 Used to build the Entity Data Model using a fluent API, it should be used once at application startup.
 
@@ -133,7 +131,7 @@ Used to build the Entity Data Model using a fluent API, it should be used once a
 |RegisterEntitySet<T>(string entitySetName, Expression<Func<T, object>> entityKeyExpression)|Registers an Entity Set of the specified type to the Entity Data Model with the specified name which can only be queried.|
 |RegisterEntitySet<T>(string entitySetName, Expression<Func<T, object>> entityKeyExpression, Capabilities capabilities)|Registers an Entity Set of the specified type to the Entity Data Model with the specified name and Capabilities.|
 
-### EntitySet
+## EntitySet
 
 Represents an Entity Set in the Entity Data Model.
 
