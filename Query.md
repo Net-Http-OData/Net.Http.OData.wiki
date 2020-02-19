@@ -1,0 +1,167 @@
+The Query Options describe an OData query which has been made against the OData service, the following classes and their public members are contained within the namespace `Net.Http.OData.Query`.
+
+# Binders
+
+The library contains 3 base classes to help with parsing OData Queries. Although you do not have to use them, they are intended to make it easier to implement parsing logic. The classes are in the namespace `Net.Http.OData.Query.Binders`.
+
+## AbstractFilterBinder
+
+Provides a template for binding the `FilterQueryOption`
+
+```csharp
+public class FilterBinder : AbstractFilterBinder
+{
+    private StringBuilder _stringBuilder;
+
+    public FilterBinder(StringBuilder stringBuilder)
+    {
+        _stringBuilder = stringBuilder;
+    }
+
+    protected override void Bind(BinaryOperatorNode binaryOperatorNode)
+    {
+        base.Bind(binaryOperatorNode.Left);
+
+        _stringBuilder.AppendLine(binaryOperatorNode.OperatorKind.ToString());
+
+        base.Bind(binaryOperatorNode.Right);
+    }
+
+    protected override void Bind(ConstantNode constantNode)
+    {
+        if (constantNode.EdmType == null)
+        {
+            _stringBuilder.AppendLine("NULL");
+        }
+        else
+        {
+            _stringBuilder.AppendLine(constantNode.Value.ToString());
+        }
+    }
+
+    protected override void Bind(FunctionCallNode functionCallNode)
+    {
+        _stringBuilder.AppendLine(functionCallNode.Name);
+
+        foreach (var parameter in functionCallNode.Parameters)
+        {
+            base.Bind(parameter);
+        }
+    }
+
+    protected override void Bind(PropertyAccessNode propertyAccessNode)
+    {
+        var propertyPath = propertyAccessNode.PropertyPath;
+
+        while (propertyPath != null)
+        {
+            _stringBuilder.Append(propertyPath.Property.Name);
+
+            if (propertyPath.Next != null)
+            {
+                 _stringBuilder.Append(‘.’);
+            }
+
+            propertyPath = propertyPath.Next;
+        }
+
+        _stringBuilder.AppendLine();
+    }
+
+    protected override void Bind(UnaryOperatorNode unaryOperatorNode)
+    {
+        _stringBuilder.AppendLine(unaryOperatorNode.OperatorKind.ToString());
+
+        base.Bind(unaryOperatorNode.Operand);
+    }
+}
+```
+
+## AbstractOrderByBinder
+
+Provides a template for binding the `OrderByQueryOption`
+
+```csharp
+public class OrderByBinder : AbstractOrderByBinder
+{
+    private StringBuilder _stringBuilder;
+
+    public OrderByBinder(StringBuilder stringBuilder)
+    {
+        _stringBuilder = stringBuilder;
+    }
+
+    protected override void Bind(OrderByProperty orderByProperty)
+    {
+        var propertyPath = orderByProperty.PropertyPath;
+
+        while (propertyPath != null)
+        {
+            _stringBuilder.Append(propertyPath.Property.Name);
+
+            if (propertyPath.Next != null)
+            {
+                 _stringBuilder.Append(‘.’);
+            }
+
+            propertyPath = propertyPath.Next;
+        }
+
+        _stringBuilder.AppendLine(orderByProperty.Direction);
+    }
+}
+```
+
+## AbstractSelectExpandBinder
+
+Provides a template for binding the `SelectExpandQueryOption`
+
+```csharp
+public class SelectExpandBinder : AbstractSelectExpandBinder
+{
+    private StringBuilder _stringBuilder;
+
+    public SelectExpandBinder(StringBuilder stringBuilder)
+    {
+        _stringBuilder = stringBuilder;
+    }
+
+    protected override void Bind(PropertyPath propertyPath)
+
+    {
+        var propertyPath = propertyAccessNode.PropertyPath;
+
+        while (propertyPath != null)
+        {
+            _stringBuilder.Append(propertyPath.Property.Name);
+
+            if (propertyPath.Next != null)
+            {
+                 _stringBuilder.Append(‘.’);
+            }
+
+            propertyPath = propertyPath.Next;
+        }
+
+        _stringBuilder.AppendLine();
+    }
+}
+```
+
+## Example Usage
+```csharp
+var stringBuilder = new StringBuilder();
+
+var selectExpandBinder = new SelectExpandBinder(stringBuilder);
+selectExpandBinder.Bind(queryOptions.Select);
+selectExpandBinder.Bind(queryOptions.Expand);
+
+var filterBinder = new FilterBinder(stringBuilder);
+filterBinder.Bind(queryOptions.Filter);
+
+var orderByBinder = new OrderByBinder(stringBuilder);
+orderByBinder.Bind(queryOptions.OrderBy);
+```
+
+# Expressions
+
