@@ -165,3 +165,11 @@ orderByBinder.Bind(queryOptions.OrderBy);
 
 # Expressions
 
+## PropertyPath
+
+Represents a property path.
+
+|Property|Description|
+|--------|-----------|
+|Next|Gets the next property in the path being referenced in the query, or null if this instance is the last (or only) property in the path.|
+|Property|Gets the [EdmProperty](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Entity-Data-Model#edmproperty) representing the property being referenced in the query.|
