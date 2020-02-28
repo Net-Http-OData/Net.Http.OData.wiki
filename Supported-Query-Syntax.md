@@ -2,135 +2,133 @@ The following parts of the OData specification are supported (or not) by the lib
 
 ## $count
 
-Operator|Status
---- | ---
-`$count=true` | implemented in Net.Http.OData 5.0
-`$count=false` | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+`$count=true` | 4.0 | implemented in Net.Http.OData 5.0.0
+`$count=false` | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ## $expand
 
-Operator|Status
---- | ---
-wildcard `$expand =*` | implemented in Net.Http.OData 5.0
-properties `$expand=Orders` | implemented in Net.Http.OData 5.0
-nested properties `$select=Orders/Product` | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+wildcard `$expand =*` | 4.0 | implemented in Net.Http.OData 5.0.0
+properties `$expand=Orders` | 4.0 | implemented in Net.Http.OData 5.0.0
+nested properties `$select=Orders/Product` | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ## $filter
 
 ### Logical Operators
 
-Operator|Status
---- | ---
-eq | implemented in Net.Http.OData 5.0
-ne | implemented in Net.Http.OData 5.0
-gt | implemented in Net.Http.OData 5.0
-ge | implemented in Net.Http.OData 5.0
-lt | implemented in Net.Http.OData 5.0
-le | implemented in Net.Http.OData 5.0
-and | implemented in Net.Http.OData 5.0
-or | implemented in Net.Http.OData 5.0
-not | implemented in Net.Http.OData 5.0
-has | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+eq | 4.0 | implemented in Net.Http.OData 5.0.0
+ne | 4.0 | implemented in Net.Http.OData 5.0.0
+gt | 4.0 | implemented in Net.Http.OData 5.0.0
+ge | 4.0 | implemented in Net.Http.OData 5.0.0
+lt | 4.0 | implemented in Net.Http.OData 5.0.0
+le | 4.0 | implemented in Net.Http.OData 5.0.0
+and | 4.0 | implemented in Net.Http.OData 5.0.0
+or | 4.0 | implemented in Net.Http.OData 5.0.0
+not | 4.0 | implemented in Net.Http.OData 5.0.0
+has | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ### Arithmetic Operators
 
-Operator|Status
---- | ---
-add | implemented in Net.Http.OData 5.0
-sub | implemented in Net.Http.OData 5.0
-mul | implemented in Net.Http.OData 5.0
-div | implemented in Net.Http.OData 5.0
-mod | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+add | 4.0 | implemented in Net.Http.OData 5.0.0
+sub | 4.0 | implemented in Net.Http.OData 5.0.0
+mul | 4.0 | implemented in Net.Http.OData 5.0.0
+div | 4.0 | implemented in Net.Http.OData 5.0.0
+mod | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ### Grouping Operators
 
-Operator|Status
---- | ---
-`()` Precedence Grouping | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+`()` Precedence Grouping | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ### String Functions
 
-Operator|Status
---- | ---
-contains | implemented in Net.Http.OData 5.0
-endswith | implemented in Net.Http.OData 5.0
-startswith | implemented in Net.Http.OData 5.0
-length | implemented in Net.Http.OData 5.0
-indexof | implemented in Net.Http.OData 5.0
-replace | implemented in Net.Http.OData 5.0
-substring | implemented in Net.Http.OData 5.0
-tolower | implemented in Net.Http.OData 5.0
-toupper | implemented in Net.Http.OData 5.0
-trim | implemented in Net.Http.OData 5.0
-concat | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+concat | 4.0 | implemented in Net.Http.OData 5.0.0
+contains | 4.0 | implemented in Net.Http.OData 5.0.0
+endswith | 4.0 | implemented in Net.Http.OData 5.0.0
+indexof | 4.0 | implemented in Net.Http.OData 5.0.0
+length | 4.0 | implemented in Net.Http.OData 5.0.0
+startswith | 4.0 | implemented in Net.Http.OData 5.0.0
+substring | 4.0 | implemented in Net.Http.OData 5.0.0
+tolower | 4.0 | implemented in Net.Http.OData 5.0.0
+toupper | 4.0 | implemented in Net.Http.OData 5.0.0
+trim | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ### Date Functions
 
-Operator|Status
---- | ---
-day | implemented in Net.Http.OData 5.0
-days | not implemented
-hour | implemented in Net.Http.OData 5.0
-minute | implemented in Net.Http.OData 5.0
-minutes | not implemented
-month | implemented in Net.Http.OData 5.0
-months | not implemented
-second | implemented in Net.Http.OData 5.0
-seconds | not implemented
-year | implemented in Net.Http.OData 5.0
-years | not implemented
-now | implemented in Net.Http.OData 5.0
-mindatetime | implemented in Net.Http.OData 5.0
-maxdatetime | implemented in Net.Http.OData 5.0
-fractionalseconds | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+date | 4.0 | not implemented
+day | 4.0 | implemented in Net.Http.OData 5.0.0
+fractionalseconds | 4.0 | implemented in Net.Http.OData 5.0.0
+hour | 4.0 | implemented in Net.Http.OData 5.0.0
+maxdatetime | 4.0 | implemented in Net.Http.OData 5.0.0
+mindatetime | 4.0 | implemented in Net.Http.OData 5.0.0
+minute | 4.0 | implemented in Net.Http.OData 5.0.0
+month | 4.0 | implemented in Net.Http.OData 5.0.0
+now | 4.0 | implemented in Net.Http.OData 5.0.0
+second | 4.0 | implemented in Net.Http.OData 5.0.0
+time | 4.0 | not implemented
+totaloffsetminutes | 4.0 | not implemented
+totalseconds | 4.0 | not implemented
+year | 4.0 | implemented in Net.Http.OData 5.0.0
 
-### Math Functions
+### Arithmetic Functions
 
-Operator|Status
---- | ---
-round | implemented in Net.Http.OData 5.0
-floor | implemented in Net.Http.OData 5.0
-ceiling | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+ceiling | 4.0 | implemented in Net.Http.OData 5.0.0
+floor | 4.0 | implemented in Net.Http.OData 5.0.0
+round | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ### Type Functions
 
-Operator|Status
---- | ---
-IsOf | implemented in Net.Http.OData 5.0
-Cast | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+Cast | 4.0 | implemented in Net.Http.OData 5.0.0
+IsOf | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ## $format
 
-Operator|Status
---- | ---
-`$format=atom` | implemented in Net.Http.OData 5.0
-`$format=json` | implemented in Net.Http.OData 5.0
-`$format=xml` | implemented in Net.Http.OData 5.0
-`$format=application/...` | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+`$format=atom` | 4.0 | not implemented
+`$format=json` | 4.0 | implemented in Net.Http.OData 5.0.0
+`$format=xml` | 4.0 | not implemented
+`$format=application/...` | 4.0 | not implemented
 
 ## $orderby
 
-Operator|Status
---- | ---
-asc `$orderby=Name asc` | implemented in Net.Http.OData 5.0
-desc `$orderby=Name desc` | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+asc `$orderby=Name asc` | 4.0 | implemented in Net.Http.OData 5.0.0
+desc `$orderby=Name desc` | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ## $select
 
-Operator|Status
---- | ---
-wildcard `$select=*` | implemented in Net.Http.OData 5.0
-properties `$select=Name, DateOfBirth` | implemented in Net.Http.OData 5.0
-nested properties `$select=Address.Postcode` | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+wildcard `$select=*` | 4.0 | implemented in Net.Http.OData 5.0.0
+properties `$select=Name, DateOfBirth` | 4.0 | implemented in Net.Http.OData 5.0.0
+nested properties `$select=Address.Postcode` | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ## $skip
 
-Operator|Status
---- | ---
-`$skip=10` | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+`$skip=10` | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ## $top
 
-Operator|Status
---- | ---
-`$top=5` | implemented in Net.Http.OData 5.0
+Operator|OData Version|Library Status
+--- | --- | ---
+`$top=5` | 4.0 | implemented in Net.Http.OData 5.0.0
