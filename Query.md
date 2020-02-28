@@ -13,39 +13,38 @@ public class FilterBinder : AbstractFilterBinder
 {
     private StringBuilder _stringBuilder;
 
-    public FilterBinder(StringBuilder stringBuilder)
-    {
-        _stringBuilder = stringBuilder;
-    }
+    public FilterBinder(StringBuilder stringBuilder) => _stringBuilder = stringBuilder;
 
     protected override void Bind(BinaryOperatorNode binaryOperatorNode)
     {
-        base.Bind(binaryOperatorNode.Left);
+        _stringBuilder.AppendLine();
 
-        _stringBuilder.AppendLine(binaryOperatorNode.OperatorKind.ToString());
+        Bind(binaryOperatorNode.Left);
 
-        base.Bind(binaryOperatorNode.Right);
+        _stringBuilder.Append(binaryOperatorNode.OperatorKind.ToString());
+
+        Bind(binaryOperatorNode.Right);
     }
 
     protected override void Bind(ConstantNode constantNode)
     {
         if (constantNode.EdmType == null)
         {
-            _stringBuilder.AppendLine("NULL");
+            _stringBuilder.Append("NULL");
         }
         else
         {
-            _stringBuilder.AppendLine(constantNode.Value.ToString());
+            _stringBuilder.Append(constantNode.Value.ToString());
         }
     }
 
     protected override void Bind(FunctionCallNode functionCallNode)
     {
-        _stringBuilder.AppendLine(functionCallNode.Name);
+        _stringBuilder.Append(functionCallNode.Name);
 
         foreach (var parameter in functionCallNode.Parameters)
         {
-            base.Bind(parameter);
+            Bind(parameter);
         }
     }
 
@@ -59,7 +58,7 @@ public class FilterBinder : AbstractFilterBinder
 
             if (propertyPath.Next != null)
             {
-                 _stringBuilder.Append(‘.’);
+                _stringBuilder.Append(".");
             }
 
             propertyPath = propertyPath.Next;
@@ -70,9 +69,9 @@ public class FilterBinder : AbstractFilterBinder
 
     protected override void Bind(UnaryOperatorNode unaryOperatorNode)
     {
-        _stringBuilder.AppendLine(unaryOperatorNode.OperatorKind.ToString());
+        _stringBuilder.Append(unaryOperatorNode.OperatorKind.ToString());
 
-        base.Bind(unaryOperatorNode.Operand);
+        Bind(unaryOperatorNode.Operand);
     }
 }
 ```
@@ -86,10 +85,7 @@ public class OrderByBinder : AbstractOrderByBinder
 {
     private StringBuilder _stringBuilder;
 
-    public OrderByBinder(StringBuilder stringBuilder)
-    {
-        _stringBuilder = stringBuilder;
-    }
+    public OrderByBinder(StringBuilder stringBuilder) => _stringBuilder = stringBuilder;
 
     protected override void Bind(OrderByProperty orderByProperty)
     {
@@ -101,13 +97,13 @@ public class OrderByBinder : AbstractOrderByBinder
 
             if (propertyPath.Next != null)
             {
-                 _stringBuilder.Append(‘.’);
+                _stringBuilder.Append(".");
             }
 
             propertyPath = propertyPath.Next;
         }
 
-        _stringBuilder.AppendLine(orderByProperty.Direction);
+        _stringBuilder.Append(" ").AppendLine(orderByProperty.Direction.ToString());
     }
 }
 ```
@@ -121,23 +117,17 @@ public class SelectExpandBinder : AbstractSelectExpandBinder
 {
     private StringBuilder _stringBuilder;
 
-    public SelectExpandBinder(StringBuilder stringBuilder)
-    {
-        _stringBuilder = stringBuilder;
-    }
+    public SelectExpandBinder(StringBuilder stringBuilder) => _stringBuilder = stringBuilder;
 
     protected override void Bind(PropertyPath propertyPath)
-
     {
-        var propertyPath = propertyAccessNode.PropertyPath;
-
         while (propertyPath != null)
         {
             _stringBuilder.Append(propertyPath.Property.Name);
 
             if (propertyPath.Next != null)
             {
-                 _stringBuilder.Append(‘.’);
+                _stringBuilder.Append(".");
             }
 
             propertyPath = propertyPath.Next;
