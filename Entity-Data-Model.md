@@ -88,7 +88,7 @@ Represents an entity property in the Entity Data Model.
 |--------|-----------|
 |PropertyInfo ClrProperty { get; }|Gets the CLR PropertyInfo for the property.|
 |EdmComplexType DeclaringType { get; }|Gets the type in the Entity Data Model which declares this property.|
-|bool IsNavigable|Gets a value indicating whether the property is navigable (i.e. a navigation property).|
+|bool IsNavigable { get; }|Gets a value indicating whether the property is navigable (i.e. a navigation property).|
 |bool IsNullable { get; }|Gets a value indicating whether the property is nullable.|
 |string Name { get; }|Gets the name of the property.|
 |EdmType PropertyType { get; }|Gets the type of the property in the Entity Data Model.|
@@ -103,20 +103,14 @@ Represents a type in the Entity Data Model.
 |string FullName { get; }|Gets the full name.|
 |string Name { get; }|Gets the name.|
 
-|Method|Description|
-|------|-----------|
-|static EdmType GetEdmType(Type clrType)|Gets the EdmType for the specified CLR type in the Entity Data Model.|
-
 ## EntityDataModel
 
 Represents the Entity Data Model.
 
 |Property|Description|
 |--------|-----------|
-|static EntityDataModel Current|Gets the current Entity Data Model.|
+|static EntityDataModel Current { get; }|Gets the current Entity Data Model.|
 |IReadOnlyDictionary<string, EntitySet> EntitySets { get; }|Gets the Entity Sets defined in the Entity Data Model.|
-|IReadOnlyCollection<string> FilterFunctions { get; }|Gets the filter functions provided by the service.|
-|IReadOnlyCollection<string> SupportedFormats { get; }|Gets the formats supported by the service.|
 
 |Method|Description|
 |------|-----------|
