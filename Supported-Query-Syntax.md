@@ -132,3 +132,6 @@ Operator|OData Version|Library Status
 Operator|OData Version|Library Status
 --- | --- | ---
 `$top=5` | 4.0 | implemented in Net.Http.OData 5.0.0
+
+# References
+[odata-v4.0-part2-url-conventions.pdf](http://docs.oasis-open.org/odata/odata/v4.0/odata-v4.0-part2-url-conventions.pdf)
