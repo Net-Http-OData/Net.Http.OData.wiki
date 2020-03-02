@@ -1,5 +1,25 @@
 The Query Options describe an OData query which has been made against the OData service, the following classes and their public members are contained within the namespace `Net.Http.OData.Query`.
 
+# Query
+
+## FilterQueryOption
+
+## FormatQueryOption
+
+## ODataQueryOptions
+
+## ODataQueryOptionsValidator
+
+## OrderByProperty
+
+## OrderByQueryOption
+
+## QueryOption
+
+## SelectExpandQueryOption
+
+## SkipTokenQueryOption
+
 # Binders
 
 The library contains 3 base classes to help with parsing OData Queries. Although you do not have to use them, they are intended to make it easier to implement parsing logic. The classes are in the namespace `Net.Http.OData.Query.Binders`.
