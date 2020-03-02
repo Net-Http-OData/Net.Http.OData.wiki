@@ -1,0 +1,1 @@
+The `Net.Http.OData` namespace contains the following classes:
