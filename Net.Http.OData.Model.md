@@ -1,4 +1,4 @@
-The Entity Data Model describes the entitites in the OData service, the following classes and their public members are contained within the namespace `Net.Http.OData.Model`.
+The Entity Data Model describes the entities in the OData service, the following classes and their public members are contained within the namespace `Net.Http.OData.Model`.
 
 ## EdmCollectionType
 
