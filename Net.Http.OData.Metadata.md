@@ -6,7 +6,7 @@ Provides the service document for the Entity Data Model which is exposed at `htt
 
 |Method|Description|
 |------|-----------|
-|static IEnumerable<ServiceDocumentItem> Create(EntityDataModel entityDataModel, ODataRequestOptions requestOptions)|Creates the ServiceDocumentItems that represent the Entity Data Model.|
+|static IEnumerable<ServiceDocumentItem> Create([EntityDataModel](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#entitydatamodel) entityDataModel, ODataRequestOptions requestOptions)|Creates the ServiceDocumentItems that represent the Entity Data Model.|
 
 ## XmlMetadataProvider
 
@@ -14,4 +14,4 @@ Provides the Metadata XML document for the Entity Data Model which is exposed at
 
 |Method|Description|
 |------|-----------|
-|static XDocument Create(EntityDataModel entityDataModel, ODataServiceOptions serviceOptions)|Creates an XDocument containing the Metadata XML document for the Entity Data Model.|
+|static XDocument Create([EntityDataModel](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#entitydatamodel) entityDataModel, ODataServiceOptions serviceOptions)|Creates an XDocument containing the Metadata XML document for the Entity Data Model.|
