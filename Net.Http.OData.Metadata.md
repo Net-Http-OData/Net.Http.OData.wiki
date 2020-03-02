@@ -1,0 +1,1 @@
+The classes in the namespace `Net.Http.OData.Metadata`
