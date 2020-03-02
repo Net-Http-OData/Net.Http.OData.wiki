@@ -16,7 +16,7 @@ The `ODataQueryOptions.Select` property represents the `$select` query option an
 
 ### PropertyPaths
 
-PropertyPaths contains the property paths (expressed as [`PropertyPath`](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Query#propertypath) objects) used in the Customer entity set.
+PropertyPaths contains the property paths (expressed as [`PropertyPath`](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath) objects) used in the Customer entity set.
 
 ```csharp
 queryOptions.Select.PropertyPaths.Count;               // 3 properties specified
@@ -83,7 +83,7 @@ constantNode.Value;                                 // new DateTime(1990, 01, 01
 
 #### Property Access Node
 
-A property access node references the property paths (expressed as [`PropertyPath`](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Query#propertypath) objects) used in the Customer entity set.
+A property access node references the property paths (expressed as [`PropertyPath`](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath) objects) used in the Customer entity set.
 
 ```csharp
 propertyAccessNode.PropertyPath.Property.Name;                   // "DateOfBirth"
@@ -103,7 +103,7 @@ The `ODataQueryOptions.OrderBy` property represents the `$orderby` query option 
 
 ### Properties
 
-Properties contains the property paths (expressed as [`PropertyPath`](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Query#propertypath) objects) used in the Customer entity set contained within `OrderByProperty` objects.
+Properties contains the property paths (expressed as [`PropertyPath`](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath) objects) used in the Customer entity set contained within `OrderByProperty` objects.
 
 ```csharp
 queryOptions.OrderBy.Properties.Count;              // 2 properties specified
