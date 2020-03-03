@@ -16,7 +16,7 @@ Represents the OData content of an error.
 
 |Property|Description|
 |--------|-----------|
-|ODataError Error { get; set; }|Gets or sets the ODataError details.|
+|[ODataError](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData#odataerror) Error { get; set; }|Gets or sets the ODataError details.|
 
 |Method|Description|
 |------|-----------|
