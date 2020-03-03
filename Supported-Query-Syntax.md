@@ -67,7 +67,7 @@ trim | 4.0 | implemented in Net.Http.OData 5.0.0
 
 Operator|OData Version|Library Status
 --- | --- | ---
-date | 4.0 | not implemented
+date | 4.0 | implemented in Net.Http.OData 5.0.0
 day | 4.0 | implemented in Net.Http.OData 5.0.0
 fractionalseconds | 4.0 | implemented in Net.Http.OData 5.0.0
 hour | 4.0 | implemented in Net.Http.OData 5.0.0
@@ -96,6 +96,21 @@ Operator|OData Version|Library Status
 --- | --- | ---
 Cast | 4.0 | implemented in Net.Http.OData 5.0.0
 IsOf | 4.0 | implemented in Net.Http.OData 5.0.0
+
+### Geo Functions
+
+Operator|OData Version|Library Status
+--- | --- | ---
+geo.distance | 4.0 | not implemented
+geo.intersects | 4.0 | not implemented
+geo.length | 4.0 | not implemented
+
+### Lambda Operators
+
+Operator|OData Version|Library Status
+--- | --- | ---
+any | 4.0 | not implemented
+all | 4.0 | not implemented
 
 ## $format
 
