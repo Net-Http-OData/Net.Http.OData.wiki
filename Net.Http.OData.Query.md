@@ -20,6 +20,23 @@ Contains deserialised values from the $format query option.
 
 ## ODataQueryOptions
 
+Contains the query options in an OData query.
+
+|Property|Description|
+|--------|-----------|
+|bool Count { get; }|Gets a value indicating whether the count query option has been specified.|
+|EntitySet EntitySet { get; }|Gets the EntitySet to apply the OData query against.|
+|SelectExpandQueryOption Expand { get; }|Gets SelectExpandQueryOption which represents the $expand query option.|
+|FilterQueryOption Filter { get; }|Gets FilterQueryOption which represents the $filter query option.|
+|FormatQueryOption Format { get; }|Gets FormatQueryOption which represents the $format query option.|
+|OrderByQueryOption OrderBy { get; }|Gets OrderByQueryOption which represents the $orderby query option.|
+|ODataRawQueryOptions RawValues { get; }|Gets the raw values of the OData query request.|
+|SearchQueryOption Search { get; }|Gets SearchQueryOption which represents the $search query option.|
+|SelectExpandQueryOption Select { get; }|Gets SelectExpandQueryOption which represents the $select query option.|
+|int? Skip { get; }|Gets the integer value specified in the $skip query option.|
+|SkipTokenQueryOption SkipToken { get; }|Gets SkipTokenQueryOption which represents the $skiptoken query option.|
+|int? Top { get; }|Gets the integer value specified in the $top query option.|
+
 ## ODataQueryOptionsValidator
 
 ## OrderByProperty
