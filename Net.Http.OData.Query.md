@@ -8,7 +8,7 @@ Contains deserialised values from the $filter query option.
 
 |Property|Description|
 |--------|-----------|
-|QueryNode Expression { get; }|Gets the expression.|
+|[QueryNode](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynode) Expression { get; }|Gets the expression.|
 
 ## FormatQueryOption
 
@@ -29,7 +29,7 @@ Represents an order by property expression in the $orderby query option.
 |Property|Description|
 |--------|-----------|
 |OrderByDirection Direction { get; }|Gets the direction the property should be ordered by.|
-|PropertyPath PropertyPath { get; }|Gets the property path to order by.|
+|[PropertyPath](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath) PropertyPath { get; }|Gets the property path to order by.|
 |string RawValue { get; }|Gets the raw request value.|
 
 ## OrderByQueryOption
@@ -38,7 +38,7 @@ Contains deserialised values from the $orderby query option.
 
 |Property|Description|
 |--------|-----------|
-|IReadOnlyList<OrderByProperty> Properties { get; }|Gets the properties the query should be ordered by.|
+|IReadOnlyList&lt;[OrderByProperty](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#orderbyproperty)&gt; Properties { get; }|Gets the properties the query should be ordered by.|
 
 ## QueryOption
 
@@ -54,7 +54,7 @@ Contains deserialised values from the $select or $expand query option.
 
 |Property|Description|
 |--------|-----------|
-|IReadOnlyList<PropertyPath> PropertyPaths { get; }|Gets the property paths specified in the query.|
+|IReadOnlyList&lt;[PropertyPath](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath)&gt; PropertyPaths { get; }|Gets the property paths specified in the query.|
 
 ## SkipTokenQueryOption
 
@@ -217,13 +217,49 @@ orderByBinder.Bind(queryOptions.OrderBy);
 
 ## BinaryOperatorNode
 
+A QueryNode which represents a binary operator with a left and right branch.
+
+|Property|Description|
+|--------|-----------|
+|[QueryNode](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynode) Left { get; }|Gets the left query node.|
+|BinaryOperatorKind OperatorKind { get; }|Gets the kind of the operator.|
+|[QueryNode](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynode) Right { get; internal set; }|Gets the right query node.|
+
 ## ConstantNode
+
+A QueryNode which represents a constant value.
+
+|Property|Description|
+|--------|-----------|
+|[EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) EdmType { get; }|Gets the EdmType of the value.|
+|string LiteralText { get; }|Gets the literal text if the constant value.|
+|object Value { get; }|Gets the constant value as an object.|
 
 ## FunctionCallNode
 
+A QueryNode which represents a function call.
+
+|Property|Description|
+|--------|-----------|
+|string Name { get; }|Gets the name of the function.|
+|IReadOnlyList&lt;[QueryNode](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynode)&gt; Parameters { get; }|Gets the parameters for the function call.|
+
 ## PropertyAccessNode
 
+A QueryNode which represents a property.
+
+|Property|Description|
+|--------|-----------|
+|[PropertyPath](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath) PropertyPath { get; }|Gets the property path being referenced in the query.|
+
 ## PropertyPath
+
+Represents a property path.
+
+|Property|Description|
+|--------|-----------|
+|[PropertyPath](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath) Next { get; }|Gets the next property in the path being referenced in the query, or null if this instance is the last (or only) property in the path.|
+|[EdmProperty](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmproperty) Property { get; }|Gets the EdmProperty representing the property being referenced in the query.|
 
 ## QueryNode
 
@@ -235,9 +271,9 @@ The base class for a query node.
 
 ## UnaryOperatorNode
 
-Represents a property path.
+A QueryNode which represents a unary operator.
 
 |Property|Description|
 |--------|-----------|
-|PropertyPath Next { get; }|Gets the next property in the path being referenced in the query, or null if this instance is the last (or only) property in the path.|
-|EdmProperty Property { get; }|Gets the [EdmProperty](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Entity-Data-Model#edmproperty) representing the property being referenced in the query.|
+|[QueryNode](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynode) Operand { get; }|Gets the operand of the unary operator.|
+|UnaryOperatorKind OperatorKind { get; }|Gets the kind of the operator.|
