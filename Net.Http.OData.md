@@ -34,3 +34,15 @@ Used to return OData content.
 |int? Count { get; set; }|Gets or sets the OData total count (@odata-count) for the response.|
 |string NextLink { get; set; }|Gets or sets the OData next link (@odata-nextlink) for the response.|
 |object Value { get; set; }|Gets or sets the OData value for the response (could be a single object or a collection.|
+
+## ODataServiceOptions
+
+Represents the OData service options for an OData service.
+
+|Property|Description|
+|--------|-----------|
+|static ODataServiceOptions Default { get; }|Gets the default OData service options with the minimum and maximum versions as supported by the library.|
+|ODataVersion MaxVersion { get; }|Gets the maximum OData version supported by the service.|
+|ODataVersion MinVersion { get; }|Gets the minimum OData version supported by the service.|
+|IReadOnlyCollection&lt;string&gt; SupportedFilterFunctions { get; }|Gets the functions supported in $filter queries by the service.|
+|IReadOnlyCollection&lt;ODataMetadataLevel&gt; SupportedMetadataLevels { get; }|Gets the metadata levels supported by the service.|
