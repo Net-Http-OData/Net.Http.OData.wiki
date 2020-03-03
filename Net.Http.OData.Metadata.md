@@ -14,4 +14,4 @@ Provides the Metadata XML document for the Entity Data Model which is exposed at
 
 |Method|Description|
 |------|-----------|
-|static XDocument Create([EntityDataModel](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#entitydatamodel) entityDataModel, ODataServiceOptions serviceOptions)|Creates an XDocument containing the Metadata XML document for the Entity Data Model.|
+|static XDocument Create([EntityDataModel](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#entitydatamodel) entityDataModel, [ODataServiceOptions](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData#odataserviceoptions) serviceOptions)|Creates an XDocument containing the Metadata XML document for the Entity Data Model.|
