@@ -24,6 +24,17 @@ Represents the OData content of an error.
 |static ODataErrorContent Create(int code, string message, string target)|Creates a newODataErrorContent for the specified values.|
 |static ODataErrorContent Create(ODataException odataException)|Creates a new ODataErrorContent from the specified ODataException.|
 
+## ODataRequestOptions
+
+Contains OData options for the request.
+
+|Property|Description|
+|--------|-----------|
+|ODataIsolationLevel IsolationLevel { get; }|Gets the OData-Isolation requested by the client, or None if not otherwise specified.|
+|ODataMetadataLevel MetadataLevel { get; }|Gets the odata.metadata level specified in the ACCEPT header by the client, or Minimal if not otherwise specified.|
+|Uri ServiceRootUri { get; }|Gets the root URI of the OData Service.|
+|ODataVersion Version { get; }|Gets the OData-Version requested by the client, or the latest supported by this library if not otherwise specified.|
+
 ## ODataResponseContent
 
 Used to return OData content.
