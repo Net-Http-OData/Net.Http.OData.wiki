@@ -4,7 +4,19 @@ The Query Options describe an OData query which has been made against the OData 
 
 ## FilterQueryOption
 
+Contains deserialised values from the $filter query option.
+
+|Property|Description|
+|--------|-----------|
+|QueryNode Expression { get; }|Gets the expression.|
+
 ## FormatQueryOption
+
+Contains deserialised values from the $format query option.
+
+|Property|Description|
+|--------|-----------|
+|MediaTypeHeaderValue MediaTypeHeaderValue { get; }|Gets the media type header value.|
 
 ## ODataQueryOptions
 
@@ -12,13 +24,41 @@ The Query Options describe an OData query which has been made against the OData 
 
 ## OrderByProperty
 
+Represents an order by property expression in the $orderby query option.
+
+|Property|Description|
+|--------|-----------|
+|OrderByDirection Direction { get; }|Gets the direction the property should be ordered by.|
+|PropertyPath PropertyPath { get; }|Gets the property path to order by.|
+|string RawValue { get; }|Gets the raw request value.|
+
 ## OrderByQueryOption
+
+Contains deserialised values from the $orderby query option.
+
+|Property|Description|
+|--------|-----------|
+|IReadOnlyList<OrderByProperty> Properties { get; }|Gets the properties the query should be ordered by.|
 
 ## QueryOption
 
+The base class for an OData System Query Option.
+
+|Property|Description|
+|--------|-----------|
+|string RawValue { get; }|Gets the raw request value.|
+
 ## SelectExpandQueryOption
 
+Contains deserialised values from the $select or $expand query option.
+
+|Property|Description|
+|--------|-----------|
+|IReadOnlyList<PropertyPath> PropertyPaths { get; }|Gets the property paths specified in the query.|
+
 ## SkipTokenQueryOption
+
+Contains deserialised values from the $skiptoken query option.
 
 # Binders
 
@@ -175,11 +215,29 @@ orderByBinder.Bind(queryOptions.OrderBy);
 
 # Expressions
 
+## BinaryOperatorNode
+
+## ConstantNode
+
+## FunctionCallNode
+
+## PropertyAccessNode
+
 ## PropertyPath
+
+## QueryNode
+
+The base class for a query node.
+
+|Property|Description|
+|--------|-----------|
+|abstract QueryNodeKind Kind { get; }|Gets the kind of query node.|
+
+## UnaryOperatorNode
 
 Represents a property path.
 
 |Property|Description|
 |--------|-----------|
-|Next|Gets the next property in the path being referenced in the query, or null if this instance is the last (or only) property in the path.|
-|Property|Gets the [EdmProperty](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Entity-Data-Model#edmproperty) representing the property being referenced in the query.|
+|PropertyPath Next { get; }|Gets the next property in the path being referenced in the query, or null if this instance is the last (or only) property in the path.|
+|EdmProperty Property { get; }|Gets the [EdmProperty](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Entity-Data-Model#edmproperty) representing the property being referenced in the query.|
