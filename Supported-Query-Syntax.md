@@ -94,8 +94,8 @@ round | 4.0 | implemented in Net.Http.OData 5.0.0
 
 Operator|OData Version|Library Status
 --- | --- | ---
-Cast | 4.0 | implemented in Net.Http.OData 5.0.0
-IsOf | 4.0 | implemented in Net.Http.OData 5.0.0
+cast | 4.0 | implemented in Net.Http.OData 5.0.0
+isof | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ### Geo Functions
 
@@ -119,6 +119,7 @@ Operator|OData Version|Library Status
 `$format=atom` | 4.0 | not implemented
 `$format=json` | 4.0 | implemented in Net.Http.OData 5.0.0
 `$format=xml` | 4.0 | not implemented
+`$format=application/json` | 4.0 | implemented in Net.Http.OData 5.0.0
 `$format=application/...` | 4.0 | not implemented
 
 ## $orderby
