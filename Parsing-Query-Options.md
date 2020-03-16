@@ -19,7 +19,7 @@ The `ODataQueryOptions.Select` property represents the `$select` query option an
 PropertyPaths contains the property paths (expressed as [`PropertyPath`](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath) objects) used in the Customer entity set.
 
 ```csharp
-queryOptions.Select.PropertyPaths.Count;               // 3 properties specified
+queryOptions.Select.PropertyPaths.Count;                        // 3 properties specified
 queryOptions.Select.PropertyPaths[0].Property.Name;             // "FirstName"
 queryOptions.Select.PropertyPaths[1].Property.Name;             // "LastName"
 queryOptions.Select.PropertyPaths[2].Property.Name;             // "DateOfBirth"
@@ -106,16 +106,16 @@ The `ODataQueryOptions.OrderBy` property represents the `$orderby` query option 
 Properties contains the property paths (expressed as [`PropertyPath`](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath) objects) used in the Customer entity set contained within `OrderByProperty` objects.
 
 ```csharp
-queryOptions.OrderBy.Properties.Count;              // 2 properties specified
+queryOptions.OrderBy.Properties.Count;                           // 2 properties specified
 
-queryOptions.OrderBy.Properties[0].Direction;       // OrderByDirection.Descending
+queryOptions.OrderBy.Properties[0].Direction;                    // OrderByDirection.Descending
 queryOptions.OrderBy.Properties[0].PropertyPath.Property;        // The Property is an EdmProperty (as per the Select properties)
 queryOptions.OrderBy.Properties[0].PropertyPath.Property.Name;   // LastName
-queryOptions.OrderBy.Properties[0].RawValue;        // "LastName desc"
+queryOptions.OrderBy.Properties[0].RawValue;                     // "LastName desc"
 
-queryOptions.OrderBy.Properties[1].Direction;       // OrderByDirection.Ascending (ascending by default if not specified)
+queryOptions.OrderBy.Properties[1].Direction;                    // OrderByDirection.Ascending (ascending by default if not specified)
 queryOptions.OrderBy.Properties[1].PropertyPath.Property.Name;   // FirstName
-queryOptions.OrderBy.Properties[1].RawValue;        // "FirstName"
+queryOptions.OrderBy.Properties[1].RawValue;                     // "FirstName"
 ```
 
 ### Raw Value
