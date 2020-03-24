@@ -396,3 +396,13 @@ A QueryNode which represents a unary operator.
 |--------|-----------|
 |[QueryNode](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynode) Operand { get; }|Gets the operand of the unary operator.|
 |[UnaryOperatorKind](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#unaryoperatorkind) OperatorKind { get; }|Gets the kind of the operator.|
+
+# Parsers
+
+## ParserSettings
+
+Contains settings used by the parsers.
+
+|Property|Description|
+|--------|-----------|
+|static DateTimeStyles DateTimeStyles { get; set; }|Gets or sets the DateTimeStyles to use for parsing DateTimeOffset if no timezone is specified in the OData query (defaults to AssumeUniversal).|
