@@ -24,7 +24,7 @@ The interface for an ODataQueryOptions validator.
 
 |Method|Description|
 |------|-----------|
-|void Validate([ODataQueryOptions](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#odataqueryoptions) queryOptions, ODataValidationSettings validationSettings)|Validates the specified query options using the specified validation settings.|
+|void Validate([ODataQueryOptions](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#odataqueryoptions) queryOptions, [ODataValidationSettings](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#odatavalidationsettings) validationSettings)|Validates the specified query options using the specified validation settings.|
 
 ## ODataQueryOptions
 
@@ -53,7 +53,41 @@ Contains the query options in an OData query.
 
 ## ODataRawQueryOptions
 
+Contains the raw query options in an OData query.
+
+|Property|Description|
+|--------|-----------|
+|string Count { get; }|Gets the raw $count query value from the incoming request Uri if specified.|
+|string Expand { get; }|Gets the raw $expand query value from the incoming request Uri if specified.|
+|string Filter { get; }|Gets the raw $filter query value from the incoming request Uri if specified.|
+|string Format { get; }|Gets the raw $format query value from the incoming request Uri if specified.|
+|string OrderBy { get; }|Gets the raw $orderby query value from the incoming request Uri if specified.|
+|string Search { get; }|Gets the raw $search query value from the incoming request Uri if specified.|
+|string Select { get; }|Gets the raw $select query value from the incoming request Uri if specified.|
+|string Skip { get; }|Gets the raw $skip query value from the incoming request Uri if specified.|
+|string SkipToken { get; }|Gets the raw $skiptoken query value from the incoming request Uri if specified.|
+|string Top { get; }|Gets the raw $top query value from the incoming request Uri if specified.|
+
 ## ODataValidationSettings
+
+Defines the validation settings to use when validating values in ODataQueryOptions.
+
+|Property|Description|
+|--------|-----------|
+|static ODataValidationSettings All|Gets the validation settings for when all OData queries are allowed.|
+|static ODataValidationSettings None|Gets the validation settings for when no OData queries are allowed.|
+|AllowedArithmeticOperators AllowedArithmeticOperators { get; set; }|Gets or sets the allowed arithmetic operators.|
+|AllowedFunctions AllowedFunctions { get; set; }|Gets or sets the allowed functions.|
+|AllowedLogicalOperators AllowedLogicalOperators { get; set; }|Gets or sets the allowed logical operators.|
+|AllowedQueryOptions AllowedQueryOptions { get; set; }|Gets or sets the allowed query options.|
+|int MaxTop { get; set; }|Gets or sets the max value allowed in the $top query option.|
+
+## OrderByDirection
+
+|Property|Description|
+|--------|-----------|
+|Ascending|The results are to be filtered by the named property in ascending order.|
+|Descending|The results are to be filtered by the named property in descending order.|
 
 ## OrderByProperty
 
