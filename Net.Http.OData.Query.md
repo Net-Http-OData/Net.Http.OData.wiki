@@ -4,7 +4,7 @@ The Query Options describe an OData query which has been made against the OData 
 
 ## FilterQueryOption
 
-Contains deserialised values from the $filter query option.
+Contains deserialised values from the `$filter` query option.
 
 |Property|Description|
 |--------|-----------|
@@ -12,7 +12,7 @@ Contains deserialised values from the $filter query option.
 
 ## FormatQueryOption
 
-Contains deserialised values from the $format query option.
+Contains deserialised values from the `$format` query option.
 
 |Property|Description|
 |--------|-----------|
@@ -25,23 +25,25 @@ Contains the query options in an OData query.
 |Property|Description|
 |--------|-----------|
 |bool Count { get; }|Gets a value indicating whether the count query option has been specified.|
-|EntitySet EntitySet { get; }|Gets the EntitySet to apply the OData query against.|
-|SelectExpandQueryOption Expand { get; }|Gets SelectExpandQueryOption which represents the $expand query option.|
-|FilterQueryOption Filter { get; }|Gets FilterQueryOption which represents the $filter query option.|
-|FormatQueryOption Format { get; }|Gets FormatQueryOption which represents the $format query option.|
-|OrderByQueryOption OrderBy { get; }|Gets OrderByQueryOption which represents the $orderby query option.|
-|ODataRawQueryOptions RawValues { get; }|Gets the raw values of the OData query request.|
-|SearchQueryOption Search { get; }|Gets SearchQueryOption which represents the $search query option.|
-|SelectExpandQueryOption Select { get; }|Gets SelectExpandQueryOption which represents the $select query option.|
+|[EntitySet](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#entitydatamodel) EntitySet { get; }|Gets the EntitySet to apply the OData query against.|
+|[SelectExpandQueryOption](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#selectexpandqueryoption) Expand { get; }|Gets SelectExpandQueryOption which represents the $expand query option.|
+|[FilterQueryOption](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#filterqueryoption) Filter { get; }|Gets FilterQueryOption which represents the $filter query option.|
+|[FormatQueryOption](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#formatqueryoption) Format { get; }|Gets FormatQueryOption which represents the $format query option.|
+|[OrderByQueryOption](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#orderbyqueryoption) OrderBy { get; }|Gets OrderByQueryOption which represents the $orderby query option.|
+|[ODataRawQueryOptions](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#odatarawqueryoptions) RawValues { get; }|Gets the raw values of the OData query request.|
+|[SearchQueryOption](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#searchqueryoption) Search { get; }|Gets SearchQueryOption which represents the $search query option.|
+|[SelectExpandQueryOption](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#selectexpandqueryoption) Select { get; }|Gets SelectExpandQueryOption which represents the $select query option.|
 |int? Skip { get; }|Gets the integer value specified in the $skip query option.|
-|SkipTokenQueryOption SkipToken { get; }|Gets SkipTokenQueryOption which represents the $skiptoken query option.|
+|[SkipTokenQueryOption](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#skiptokenqueryoption) SkipToken { get; }|Gets SkipTokenQueryOption which represents the $skiptoken query option.|
 |int? Top { get; }|Gets the integer value specified in the $top query option.|
 
 ## ODataQueryOptionsValidator
 
+## ODataRawQueryOptions
+
 ## OrderByProperty
 
-Represents an order by property expression in the $orderby query option.
+Represents an order by property expression in the `$orderby` query option.
 
 |Property|Description|
 |--------|-----------|
@@ -51,7 +53,7 @@ Represents an order by property expression in the $orderby query option.
 
 ## OrderByQueryOption
 
-Contains deserialised values from the $orderby query option.
+Contains deserialised values from the `$orderby` query option.
 
 |Property|Description|
 |--------|-----------|
@@ -65,9 +67,13 @@ The base class for an OData System Query Option.
 |--------|-----------|
 |string RawValue { get; }|Gets the raw request value.|
 
+## SearchQueryOption
+
+Contains deserialised values from the `$search` query option.
+
 ## SelectExpandQueryOption
 
-Contains deserialised values from the $select or $expand query option.
+Contains deserialised values from the `$select` or `$expand` query option.
 
 |Property|Description|
 |--------|-----------|
@@ -75,7 +81,7 @@ Contains deserialised values from the $select or $expand query option.
 
 ## SkipTokenQueryOption
 
-Contains deserialised values from the $skiptoken query option.
+Contains deserialised values from the `$skiptoken` query option.
 
 # Binders
 
