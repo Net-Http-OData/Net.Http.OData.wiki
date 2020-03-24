@@ -336,7 +336,7 @@ A QueryNode which represents a strongly typed constant value.
 
 |Property|Description|
 |--------|-----------|
-|new T Value { get; }|Gets the constant value.|
+|T Value { get; }|Gets the constant value.|
 
 ## FunctionCallNode
 
@@ -395,4 +395,4 @@ A QueryNode which represents a unary operator.
 |Property|Description|
 |--------|-----------|
 |[QueryNode](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynode) Operand { get; }|Gets the operand of the unary operator.|
-|UnaryOperatorKind OperatorKind { get; }|Gets the kind of the operator.|
+|[UnaryOperatorKind](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#unaryoperatorkind) OperatorKind { get; }|Gets the kind of the operator.|
