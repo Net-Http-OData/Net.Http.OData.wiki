@@ -41,10 +41,10 @@ The `ODataQueryOptions.Filter` property represents the `$filter` query option an
 
 The expression is an object graph which represents the query as `QueryNode` instances. There are a number of types of Query Node and the `QueryNodeKind` enumeration lists them. In our example above, we have a simple binary expression which would be represented as follows:
 
-                                              (BinaryOperatorKind)
-                                                ------ gt ------
-                                        (Left) |                | (Right)
-                                          DateOfBirth      1990-01-01
+                                    (BinaryOperatorKind)
+                                      ------ gt ------
+                              (Left) |                | (Right)
+                                DateOfBirth      1990-01-01
 
 Firstly we need to know what kind of expression we are dealing with.
 
