@@ -95,7 +95,7 @@ Represents an order by property expression in the `$orderby` query option.
 
 |Property|Description|
 |--------|-----------|
-|OrderByDirection Direction { get; }|Gets the direction the property should be ordered by.|
+|[OrderByDirection](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#orderbydirection) Direction { get; }|Gets the direction the property should be ordered by.|
 |[PropertyPath](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#propertypath) PropertyPath { get; }|Gets the property path to order by.|
 |string RawValue { get; }|Gets the raw request value.|
 
@@ -286,6 +286,27 @@ orderByBinder.Bind(queryOptions.OrderBy);
 
 # Expressions
 
+## BinaryOperatorKind
+
+The kinds of binary operator.
+
+|Property|Description|
+|--------|-----------|
+|Or||
+|And||
+|Equal||
+|NotEqual||
+|GreaterThan||
+|GreaterThanOrEqual||
+|LessThan||
+|LessThanOrEqual||
+|Add||
+|Subtract||
+|Multiply||
+|Divide||
+|Modulo||
+|Has||
+
 ## BinaryOperatorNode
 
 A QueryNode which represents a binary operator with a left and right branch.
@@ -293,7 +314,7 @@ A QueryNode which represents a binary operator with a left and right branch.
 |Property|Description|
 |--------|-----------|
 |[QueryNode](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynode) Left { get; }|Gets the left query node.|
-|BinaryOperatorKind OperatorKind { get; }|Gets the kind of the operator.|
+|[BinaryOperatorKind](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#binaryoperatorkind) OperatorKind { get; }|Gets the kind of the operator.|
 |[QueryNode](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynode) Right { get; internal set; }|Gets the right query node.|
 
 ## ConstantNode
@@ -305,6 +326,17 @@ A QueryNode which represents a constant value.
 |[EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) EdmType { get; }|Gets the EdmType of the value.|
 |string LiteralText { get; }|Gets the literal text if the constant value.|
 |object Value { get; }|Gets the constant value as an object.|
+
+_If the value in this ConstantNode is a Value Type, it will be boxed on demand by calling the Value getter.
+To avoid boxing/unboxing then cast this ConstantNode to the appropriate [ConstantNode&lt;T&gt;](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#constantnodet) and acces the value via that instead._
+
+## ConstantNode&lt;T&gt;
+
+A QueryNode which represents a strongly typed constant value.
+
+|Property|Description|
+|--------|-----------|
+|new T Value { get; }|Gets the constant value.|
 
 ## FunctionCallNode
 
@@ -338,7 +370,23 @@ The base class for a query node.
 
 |Property|Description|
 |--------|-----------|
-|abstract QueryNodeKind Kind { get; }|Gets the kind of query node.|
+|abstract [QueryNodeKind](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#querynodeKind) Kind { get; }|Gets the kind of query node.|
+
+## QueryNodeKind
+
+|Property|Description|
+|--------|-----------|
+|BinaryOperator||
+|PropertyAccess||
+|Constant||
+|FunctionCall||
+|UnaryOperator||
+
+## UnaryOperatorKind
+
+|Property|Description|
+|--------|-----------|
+|Not||
 
 ## UnaryOperatorNode
 
