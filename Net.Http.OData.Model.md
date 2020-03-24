@@ -6,7 +6,7 @@ Represents a collection type in the Entity Data Model.
 
 |Property|Description|
 |--------|-----------|
-|EdmType ContainedType { get; }|Gets the EdmType contained in the collection.|
+|[EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) ContainedType { get; }|Gets the EdmType contained in the collection.|
 
 ## EdmComplexType
 
@@ -14,12 +14,12 @@ Represents a complex type in the Entity Data Model.
 
 |Property|Description|
 |--------|-----------|
-|EdmType BaseType { get; }|Gets the EdmType from which this EdmComplexType directly inherits.|
-|IReadOnlyList<EdmProperty> Properties { get; }|Gets the properties defined on the type.|
+|[EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) BaseType { get; }|Gets the EdmType from which this EdmComplexType directly inherits.|
+|IReadOnlyList&lt;[EdmProperty](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmproperty)&gt; Properties { get; }|Gets the properties defined on the type.|
 
 |Method|Description|
 |------|-----------|
-|EdmProperty GetProperty(string name)|Gets the property with the specified name.|
+|[EdmProperty](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmproperty) GetProperty(string name)|Gets the property with the specified name.|
 
 ## EdmEnumMember
 
@@ -36,7 +36,7 @@ Represents an Enum type in the Entity Data Model.
 
 |Property|Description|
 |--------|-----------|
-|IReadOnlyList<EdmEnumMember> Members { get; }|Gets the EdmEnumMembers that represent the values of the underlying enum.|
+|IReadOnlyList&lt;[EdmEnumMember](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmenummember)&gt; Members { get; }|Gets the EdmEnumMembers that represent the values of the underlying enum.|
 
 |Method|Description|
 |------|-----------|
@@ -48,37 +48,37 @@ Represents a primitive type in the Entity Data Model.
 
 |Property|Description|
 |------|-----------|
-|static EdmType Binary { get; }||
-|static EdmType Boolean { get; }||
-|static EdmType Byte { get; }||
-|static EdmType Date { get; }||
-|static EdmType DateTimeOffset { get; }||
-|static EdmType Decimal { get; }||
-|static EdmType Double { get; }||
-|static EdmType Duration { get; }||
-|static EdmType Guid { get; }||
-|static EdmType Int16 { get; }||
-|static EdmType Int32 { get; }||
-|static EdmType Int64 { get; }||
-|static EdmType NullableBoolean { get; }||
-|static EdmType NullableByte { get; }||
-|static EdmType NullableDate { get; }||
-|static EdmType NullableDateTimeOffset { get; }||
-|static EdmType NullableDecimal { get; }||
-|static EdmType NullableDouble { get; }||
-|static EdmType NullableDuration { get; }||
-|static EdmType NullableGuid { get; }||
-|static EdmType NullableInt16 { get; }||
-|static EdmType NullableInt32 { get; }||
-|static EdmType NullableInt64 { get; }||
-|static EdmType NullableSByte { get; }||
-|static EdmType NullableSingle { get; }||
-|static EdmType NullableTimeOfDay { get; }||
-|static EdmType SByte { get; }||
-|static EdmType Single { get; }||
-|static EdmType Stream { get; }||
-|static EdmType String { get; }||
-|static EdmType TimeOfDay { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Binary { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Boolean { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Byte { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Date { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) DateTimeOffset { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Decimal { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Double { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Duration { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Guid { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Int16 { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Int32 { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Int64 { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableBoolean { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableByte { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableDate { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableDateTimeOffset { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableDecimal { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableDouble { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableDuration { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableGuid { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableInt16 { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableInt32 { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableInt64 { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableSByte { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableSingle { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) NullableTimeOfDay { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) SByte { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Single { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) Stream { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) String { get; }||
+|static [EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) TimeOfDay { get; }||
 
 ## EdmProperty
 
@@ -87,11 +87,11 @@ Represents an entity property in the Entity Data Model.
 |Property|Description|
 |--------|-----------|
 |PropertyInfo ClrProperty { get; }|Gets the CLR PropertyInfo for the property.|
-|EdmComplexType DeclaringType { get; }|Gets the type in the Entity Data Model which declares this property.|
+|[EdmComplexType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmcomplextype) DeclaringType { get; }|Gets the type in the Entity Data Model which declares this property.|
 |bool IsNavigable { get; }|Gets a value indicating whether the property is navigable (i.e. a navigation property).|
 |bool IsNullable { get; }|Gets a value indicating whether the property is nullable.|
 |string Name { get; }|Gets the name of the property.|
-|EdmType PropertyType { get; }|Gets the type of the property in the Entity Data Model.|
+|[EdmType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmtype) PropertyType { get; }|Gets the type of the property in the Entity Data Model.|
 
 ## EdmType
 
@@ -109,12 +109,12 @@ Represents the Entity Data Model.
 
 |Property|Description|
 |--------|-----------|
-|static EntityDataModel Current { get; }|Gets the current Entity Data Model.|
-|IReadOnlyDictionary<string, EntitySet> EntitySets { get; }|Gets the Entity Sets defined in the Entity Data Model.|
+|static [EntityDataModel](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#entitydatamodel) Current { get; }|Gets the current Entity Data Model.|
+|IReadOnlyDictionary<string, [EntitySet](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#entityset)> EntitySets { get; }|Gets the Entity Sets defined in the Entity Data Model.|
 
 |Method|Description|
 |------|-----------|
-|EntitySet EntitySetForPath(string path)|Gets the EntitySet for the path segment of a URI.|
+|[EntitySet](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#entityset) EntitySetForPath(string path)|Gets the EntitySet for the path segment of a URI.|
 
 ## EntityDataModelBuilder
 
@@ -132,6 +132,6 @@ Represents an Entity Set in the Entity Data Model.
 |Property|Description|
 |--------|-----------|
 |Capabilities Capabilities { get; }|Gets the Capabilities of the Entity Set.|
-|EdmComplexType EdmType { get; }|Gets the EdmComplexType of the entities in the set.|
-|EdmProperty EntityKey { get; }|Gets the EdmProperty which is the entity key.|
+|[EdmComplexType](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmcomplextype) EdmType { get; }|Gets the EdmComplexType of the entities in the set.|
+|[EdmProperty](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Model#edmproperty) EntityKey { get; }|Gets the EdmProperty which is the entity key.|
 |string Name { get; }|Gets the name of the Entity Set.|
