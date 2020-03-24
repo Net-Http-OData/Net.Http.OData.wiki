@@ -18,6 +18,14 @@ Contains deserialised values from the `$format` query option.
 |--------|-----------|
 |MediaTypeHeaderValue MediaTypeHeaderValue { get; }|Gets the media type header value.|
 
+## IODataQueryOptionsValidator
+
+The interface for an ODataQueryOptions validator.
+
+|Method|Description|
+|------|-----------|
+|void Validate([ODataQueryOptions](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#odataqueryoptions) queryOptions, ODataValidationSettings validationSettings)|Validates the specified query options using the specified validation settings.|
+
 ## ODataQueryOptions
 
 Contains the query options in an OData query.
@@ -38,6 +46,10 @@ Contains the query options in an OData query.
 |int? Top { get; }|Gets the integer value specified in the $top query option.|
 
 ## ODataQueryOptionsValidator
+
+|Method|Description|
+|------|-----------|
+|static [IODataQueryOptionsValidator](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#iodataqueryoptionsvalidator) GetValidator(ODataVersion odataVersion)|Gets the IODataQueryOptionsValidator for the specified ODataVersion.|
 
 ## ODataRawQueryOptions
 
