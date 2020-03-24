@@ -53,6 +53,8 @@ Contains the query options in an OData query.
 
 ## ODataRawQueryOptions
 
+## ODataValidationSettings
+
 ## OrderByProperty
 
 Represents an order by property expression in the `$orderby` query option.
