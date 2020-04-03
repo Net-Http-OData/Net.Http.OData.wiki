@@ -1,4 +1,4 @@
-Due to the OData naming of certain properties, this library uses Json serialization attributes to specify the names (e.g. “@odata.count”).
+Due to the OData naming of certain properties, this library uses Json serialization attributes to specify the names (e.g. `@odata.count`).
 
 The following serialisers (and versions) are currently catered or:
 
