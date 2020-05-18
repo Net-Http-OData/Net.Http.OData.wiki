@@ -77,9 +77,9 @@ minute | 4.0 | implemented in Net.Http.OData 5.0.0
 month | 4.0 | implemented in Net.Http.OData 5.0.0
 now | 4.0 | implemented in Net.Http.OData 5.0.0
 second | 4.0 | implemented in Net.Http.OData 5.0.0
-time | 4.0 | not implemented
+time | 4.0 | implemented in Net.Http.OData 5.1.0
 totaloffsetminutes | 4.0 | implemented in Net.Http.OData 5.0.0
-totalseconds | 4.0 | not implemented
+totalseconds | 4.0 | implemented in Net.Http.OData 5.1.0
 year | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ### Arithmetic Functions
