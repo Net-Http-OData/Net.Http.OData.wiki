@@ -135,7 +135,7 @@ Operator|OData Version|Library Status
 --- | --- | ---
 wildcard `$select=*` | 4.0 | implemented in Net.Http.OData 5.0.0
 properties `$select=Name, DateOfBirth` | 4.0 | implemented in Net.Http.OData 5.0.0
-nested properties `$select=Address.Postcode` | 4.0 | implemented in Net.Http.OData 5.0.0
+nested properties `$select=Address/Postcode` | 4.0 | implemented in Net.Http.OData 5.0.0
 
 ## $skip
 
