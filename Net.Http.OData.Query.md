@@ -174,17 +174,6 @@ A QueryNode which represents a constant value.
 |string LiteralText { get; }|Gets the literal text if the constant value.|
 |object Value { get; }|Gets the constant value as an object.|
 
-_If the value in this ConstantNode is a Value Type, it will be boxed on demand by calling the Value getter.
-To avoid boxing/unboxing then cast this ConstantNode to the appropriate [ConstantNode&lt;T&gt;](https://github.com/Net-Http-OData/Net.Http.OData/wiki/Net.Http.OData.Query#constantnodet) and acces the value via that instead._
-
-## ConstantNode&lt;T&gt;
-
-A QueryNode which represents a strongly typed constant value.
-
-|Property|Description|
-|--------|-----------|
-|T Value { get; }|Gets the constant value.|
-
 ## FunctionCallNode
 
 A QueryNode which represents a function call.
