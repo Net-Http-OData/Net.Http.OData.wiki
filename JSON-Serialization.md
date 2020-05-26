@@ -21,8 +21,7 @@ NullValueHandling = NullValueHandling.Ignore
 **System.Text.Json.JsonSerializerOptions - expected configuration**
 
 ```csharp
+DictionaryKeyPolicy = JsonNamingPolicy.CamelCase
 IgnoreNullValues = true
 PropertyNamingPolicy = JsonNamingPolicy.CamelCase
 ```
-
-_Note: System.Text.Json doesn’t seem to honour the `PropertyNamingPolicy` for dynamic objects (ExpandoObject)_
