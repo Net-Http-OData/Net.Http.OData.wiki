@@ -52,7 +52,7 @@ Firstly we need to know what kind of expression we are dealing with.
 queryOptions.Filter.Expression.Kind;                   // QueryNodeKind.BinaryOperator
 
 // Cast the expression as the indicated kind
-var binaryOperatorNode = ((BinaryOperatorNode)queryOptions.Filter.Expression);
+var binaryOperatorNode = (BinaryOperatorNode)queryOptions.Filter.Expression;
 ```
 
 #### Binary Operator Node
