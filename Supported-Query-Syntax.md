@@ -109,8 +109,8 @@ geo.length | 4.0 | not implemented
 
 Operator|OData Version|Library Status
 --- | --- | ---
-any | 4.0 | not implemented
-all | 4.0 | not implemented
+any | 4.0 | _implementing in Net.Http.OData 6.0.0_
+all | 4.0 | _implementing in Net.Http.OData 6.0.0_
 
 ## $format
 
